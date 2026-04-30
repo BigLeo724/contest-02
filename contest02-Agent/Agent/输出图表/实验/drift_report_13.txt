@@ -1,0 +1,13 @@
+Total building stories: 8
+Story heights (mm): [3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0]
+Layer-wise interstory drift ratios (1/unit):
+  Layer  1: 0.000284 -> OK
+  Layer  2: 0.000705 -> OK
+  Layer  3: 0.001064 -> OK
+  Layer  4: 0.001393 -> OK
+  Layer  5: 0.001703 -> OK
+  Layer  6: 0.002000 -> EXCEEDS
+  Layer  7: 0.002286 -> EXCEEDS
+  Layer  8: 0.002564 -> EXCEEDS
+Non-compliant layers: [6, 7, 8]
+Conclusion: Structural drift exceeds code-specified limit (1/550). Reinforcement required.

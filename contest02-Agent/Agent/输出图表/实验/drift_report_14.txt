@@ -1,0 +1,13 @@
+Total number of stories: 8
+Story heights (mm): [3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0]
+Layer-wise inter-story drift ratios and compliance:
+  Story  1: 0.002341 (limit 0.001818) → EXCEEDS
+  Story  2: 0.002251 (limit 0.001818) → EXCEEDS
+  Story  3: 0.002075 (limit 0.001818) → EXCEEDS
+  Story  4: 0.001818 (limit 0.001818) → EXCEEDS
+  Story  5: 0.001492 (limit 0.001818) → OK
+  Story  6: 0.001109 (limit 0.001818) → OK
+  Story  7: 0.000683 (limit 0.001818) → OK
+  Story  8: 0.000231 (limit 0.001818) → OK
+Summary: 4 out of 8 stories exceed 1/550 limit.
+Conclusion: Structural drift non-compliance detected. Recommend reinforcement per Optimizer_Agent.

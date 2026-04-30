@@ -1,0 +1,13 @@
+Total building stories: 8
+Story heights (mm): [3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0]
+Drift ratio limit: 1/550 ≈ 0.001818
+Per-story interstory drift ratios and compliance:
+  Story  1: 0.000188 → PASS
+  Story  2: 0.000562 → PASS
+  Story  3: 0.000937 → PASS
+  Story  4: 0.001313 → PASS
+  Story  5: 0.001687 → PASS
+  Story  6: 0.002063 → EXCEED
+  Story  7: 0.002437 → EXCEED
+  Story  8: 0.002812 → EXCEED
+CONCLUSION: At least one story exceeds the interstory drift limit (1/550). Structural reinforcement required.

@@ -1,0 +1,16 @@
+=== BIM Inter-Story Drift Compliance Report ===
+Number of stories (N): 7
+Story heights (mm): [3200, 3100, 3050, 3000, 3000, 2950, 2900]
+Drift ratios (1/mm): ['0.002190', '0.002148', '0.001958', '0.001663', '0.001251', '0.000790', '0.000272']
+Limit (1/550): 0.001818
+
+Per-story evaluation:
+  Story  1: 0.002190 → EXCEED
+  Story  2: 0.002148 → EXCEED
+  Story  3: 0.001958 → EXCEED
+  Story  4: 0.001663 → OK
+  Story  5: 0.001251 → OK
+  Story  6: 0.000790 → OK
+  Story  7: 0.000272 → OK
+
+❌ Exceedance detected at story(s): [1, 2, 3]. Requires structural reinforcement.

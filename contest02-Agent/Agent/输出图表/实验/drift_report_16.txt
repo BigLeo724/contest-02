@@ -1,0 +1,18 @@
+BIM Structural Drift Compliance Report
+==================================================
+Total building stories (N): 8
+Story heights (mm): [3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000]
+Drift limit (1/550): 0.001818
+
+Layer-wise inter-story drift ratios:
+  Story  1: 0.002341 → EXCEEDS LIMIT
+  Story  2: 0.002251 → EXCEEDS LIMIT
+  Story  3: 0.002075 → EXCEEDS LIMIT
+  Story  4: 0.001818 → EXCEEDS LIMIT
+  Story  5: 0.001492 → PASS
+  Story  6: 0.001109 → PASS
+  Story  7: 0.000683 → PASS
+  Story  8: 0.000231 → PASS
+
+CONCLUSION: NON-COMPLIANT — At least one story exceeds 1/550 drift limit.
+Recommendation: Engage Optimizer_Agent for lateral system reinforcement.

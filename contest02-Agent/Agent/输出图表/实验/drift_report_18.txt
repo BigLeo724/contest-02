@@ -1,0 +1,15 @@
+=== BIM Inter-Story Drift Compliance Report ===
+Input story heights (mm): [3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0]
+Number of stories (N): 7
+Drift ratio limit: 1/550 ≈ 0.001818
+
+Layer-wise drift ratios and compliance:
+  Story  1: 0.002336 → EXCEEDS LIMIT
+  Story  2: 0.002219 → EXCEEDS LIMIT
+  Story  3: 0.001991 → EXCEEDS LIMIT
+  Story  4: 0.001663 → OK
+  Story  5: 0.001251 → OK
+  Story  6: 0.000777 → OK
+  Story  7: 0.000263 → OK
+
+CONCLUSION: At least one inter-story drift ratio exceeds 1/550.
